@@ -1,0 +1,20 @@
+{
+  "name": "pronto-billion-row-challenge",
+  "private": true,
+  "description": "Pronto's Billion Row Challenge",
+  "scripts": {
+    "dev": "concurrently -n back,front -c blue,cyan --kill-others-on-fail \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:back": "npm --prefix backend run dev",
+    "dev:front": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "typecheck": "npm --prefix backend run typecheck",
+    "check": "biome check .",
+    "check:fix": "biome check --write .",
+    "format": "biome format --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "concurrently": "^10.1.0"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite & local data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-*
+backend/data/
+
+# Logs & temporary captures
+*.log
+npm-debug.log*
+dados.txt
+coverage/
